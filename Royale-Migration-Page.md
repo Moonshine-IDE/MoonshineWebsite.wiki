@@ -1,11 +1,8 @@
 # Migrate Flex applications to JS/HTML using Royale
 
-**Why migrate Flex applications?**
+## Why migrate Flex applications?
 	
-	Adobe has announced that it will end its support of Adobe Flash on
-	Dec 31, 2020 (### link). Flex will still run on desktop and mobile
-	using Adobe AIR (### https://airsdk.harman.com/), but if your
-	application runs in a web browser it's time to move on.
+Adobe has [announced](https://theblog.adobe.com/adobe-flash-update/) that it will end its support of Adobe Flash on Dec 31, 2020. Flex will still run on desktop and mobile using Adobe AIR ([Harman](https://airsdk.harman.com/)), but if your application runs in a web browser it's time to move on.
 
 **Why use Royale?**
 
