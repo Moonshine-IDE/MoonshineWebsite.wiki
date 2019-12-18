@@ -16,7 +16,7 @@ Yes. Royale can interface with 3rd party JS libraries and incorporate them in it
 
 ## Can I do the migration by myself?
 
-Yes. [Apache Royale®](https://royale.apache.org/) is an open source project that is hosted on [GitHub]( https://github.com/apache/royale-asjs). It's free and is backed by a dedicated community of developers. You are encouraged to get [involved and join](https://royale.apache.org/mailing-lists/).
+Yes. [Apache Royale®](https://royale.apache.org/) is an open source project that is hosted on [GitHub]( https://github.com/apache/royale-asjs). It's free and is backed by a dedicated community of developers. You are encouraged to [get involved and join](https://royale.apache.org/mailing-lists/).
 	
 We can still offer you paid support depending on your needs. This can include training, regular meetings, writing missing components, or adding a feature to your [Moonshine IDE](https://moonshine-ide.com/).
 
